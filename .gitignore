@@ -1,0 +1,20 @@
+# Claude Code related
+.claude/
+CLAUDE.md
+CLAUDE.local.md
+.claudeignore
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Temp / backup files
+*.tmp
+*.bak
+*.swp
+*~
+
+# Logs
+*.log
